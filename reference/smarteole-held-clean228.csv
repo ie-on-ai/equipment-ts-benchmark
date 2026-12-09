@@ -1,0 +1,12 @@
+model,origins,mae_mean,mae_median,peak_ae_mean
+chronos3-base_pf_c2048,228,21.09,8.267,34.954
+chronos3-base_pf_c2048_max,228,,,29.287
+chronos3-small_pf_c2048,228,24.774,11.199,47.919
+chronos3-small_pf_c512,228,23.215,9.94,48.544
+chronos3-small_uni_c512,228,111.214,75.669,263.166
+persistence,228,132.448,90.966,301.631
+poly3_ridge_pf_c2048,228,40.657,22.846,60.403
+ridge_pf_c2048,228,78.871,66.178,121.271
+ridge_pf_c512,228,52.101,43.545,130.031
+timestral_pf_c2048,228,23.364,10.253,44.232
+timestral_uni_c512,228,113.197,76.005,270.175

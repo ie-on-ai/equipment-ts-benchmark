@@ -1,0 +1,86 @@
+{
+  "smarteole-wind-farm-control": {
+    "title": "SMARTEOLE Wind Farm Control open dataset (7 Senvion MM82 turbines, 1-min SCADA)",
+    "license": "Etalab-2.0",
+    "source_page": "https://zenodo.org/records/7342466",
+    "citation": "Simley, E., Fleming, P., Girard, N., Alloin, L., Godefroy, E., & Duc, T. (2022). SMARTEOLE Wind Farm Control open dataset. Zenodo. https://doi.org/10.5281/zenodo.7342466",
+    "files": [
+      {
+        "filename": "SMARTEOLE-WFC-open-dataset.zip",
+        "url": "https://zenodo.org/api/records/7342466/files/SMARTEOLE-WFC-open-dataset.zip/content",
+        "sha256": "c3c309b198c815b14f160b502a5f1d0d6b74a5414852ff737f6f7e13834eed9a",
+        "bytes": 150226596
+      }
+    ]
+  },
+  "tongji-ncm-nca-cells": {
+    "title": "Tongji / KIT commercial 18650 lithium-ion cell aging dataset (NCA, NCM, NCM+NCA)",
+    "license": "CC-BY-4.0",
+    "source_page": "https://zenodo.org/records/6405084",
+    "citation": "Zhu, J., et al. (2022). Data-driven capacity estimation of commercial lithium-ion batteries from voltage relaxation. Nature Communications 13, 2261. https://doi.org/10.5281/zenodo.6405084",
+    "files": [
+      {
+        "filename": "Dataset_1_NCA_battery.zip",
+        "url": "https://zenodo.org/api/records/6405084/files/Dataset_1_NCA_battery.zip/content",
+        "sha256": "0d58f6f09f4ada76c2c3ab038ce98926ebdba7d18aaa31a9d7bebdccc9a834ac",
+        "bytes": 579629324
+      },
+      {
+        "filename": "Dataset_2_NCM_battery.zip",
+        "url": "https://zenodo.org/api/records/6405084/files/Dataset_2_NCM_battery.zip/content",
+        "sha256": "942e1dc6cdaf900be350dd36dcb2b310cc49872775f1650e7b3306667e439d0f",
+        "bytes": 737047539
+      },
+      {
+        "filename": "Dataset_3_NCM_NCA_battery.zip",
+        "url": "https://zenodo.org/api/records/6405084/files/Dataset_3_NCM_NCA_battery.zip/content",
+        "sha256": "a82e33ada100f91ab6cf99a654bb9f0572ce48ee7edbc5dad9d0665e7eccfe3a",
+        "bytes": 356066478
+      }
+    ]
+  },
+  "matr-fast-charge-cells": {
+    "title": "MATR fast-charge LFP/graphite battery cells, three batches (Severson et al., 2019)",
+    "license": "CC-BY-4.0",
+    "source_page": "https://data.matr.io/1/projects/5c48dd2bc625d700019f3204",
+    "citation": "Severson, K. A., et al. (2019). Data-driven prediction of battery cycle life before capacity degradation. Nature Energy 4, 383-391.",
+    "files": [
+      {
+        "filename": "2017-05-12_batchdata_updated_struct_errorcorrect.mat",
+        "url": null,
+        "sha256": "9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba",
+        "bytes": 3025320241,
+        "manual": true
+      },
+      {
+        "filename": "2017-06-30_batchdata_updated_struct_errorcorrect.mat",
+        "url": null,
+        "sha256": "63ab200d09ecb237fee5ef3a5c5db76e3212e3206a0bd92f769e1427fed338b8",
+        "bytes": 2007331155,
+        "manual": true
+      },
+      {
+        "filename": "2018-04-12_batchdata_updated_struct_errorcorrect.mat",
+        "url": null,
+        "sha256": "62c30e413b63e6144720e016deed3661fac8468641794a5807b123fe84717998",
+        "bytes": 3236690412,
+        "manual": true
+      }
+    ]
+  },
+  "hust-lfp-cells": {
+    "title": "HUST LFP battery cell cycling dataset (Ma et al., 2022)",
+    "license": "CC-BY-4.0",
+    "source_page": "https://data.mendeley.com/datasets/nsc7hnsg4s/2",
+    "citation": "Ma, G., et al. (2022). Real-time personalized health status prediction of lithium-ion batteries using deep transfer learning. Energy & Environmental Science 15(10), 4083-4094. https://doi.org/10.1039/d2ee01676a",
+    "files": [
+      {
+        "filename": "our_data.zip",
+        "url": null,
+        "sha256": "071d24617153693b0d29059568525e620f6af6512acc9d00c98c7adcf15125db",
+        "bytes": 1188136932,
+        "manual": true
+      }
+    ]
+  }
+}

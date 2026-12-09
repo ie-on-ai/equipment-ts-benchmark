@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "equipment-ts-benchmark"
+version = "0.1.0"
+description = "Reproducible, leakage-guarded benchmark of open-weight time-series foundation models (Chronos-3, Mistral Timestral-209M, Chronos-2, TimesFM 2.5) on open-licensed industrial equipment datasets."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "h5py>=3.12",
+]
+
+[project.optional-dependencies]
+chronos3 = [
+  "torch>=2.5",
+  "chronos-forecasting==3.0.0",
+]
+timestral = [
+  "torch>=2.5",
+  "timestral @ git+https://github.com/mistralai/timestral.git@a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff",
+]
+all-models = [
+  "torch>=2.5",
+  "chronos-forecasting==3.0.0",
+  "timestral @ git+https://github.com/mistralai/timestral.git@a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+eqbench = "eqbench.cli:main"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eqbench"]

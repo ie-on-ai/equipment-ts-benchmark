@@ -1,0 +1,1119 @@
+lab,method,unit,life_k,class,t_issue,lead
+MATR,chronos2,EL150800453113,718,in time,630,88
+MATR,chronos2,EL150800453240,690,in time,620,70
+MATR,chronos2,EL150800453773,616,in time,520,96
+MATR,chronos2,EL150800460506,703,in time,610,93
+MATR,chronos2,EL150800460507,859,early,720,139
+MATR,chronos2,EL150800460514,1851,in time,1780,71
+MATR,chronos2,EL150800460522,856,early,740,116
+MATR,chronos2,EL150800460601,647,in time,550,97
+MATR,chronos2,EL150800460615,708,in time,610,98
+MATR,chronos2,EL150800460642,624,in time,530,94
+MATR,chronos2,EL150800460644,916,early,800,116
+MATR,chronos2,EL150800460647,1050,early,930,120
+MATR,chronos2,EL150800460653,861,early,750,111
+MATR,chronos2,EL150800460656,598,in time,510,88
+MATR,chronos2,EL150800460659,869,in time,770,99
+MATR,chronos2,EL150800463229,965,in time,880,85
+MATR,chronos2,EL150800463886,635,in time,560,75
+MATR,chronos2,EL150800464883,1073,in time,1000,73
+MATR,chronos2,EL150800464977,1433,in time,1370,63
+MATR,chronos2,EL150800465027,869,in time,780,89
+MATR,chronos2,el150800460478,494,in time,430,64
+MATR,chronos2,el150800460480,487,in time,430,57
+MATR,chronos2,el150800460492,499,in time,440,59
+MATR,chronos2,el150800460498,462,in time,400,62
+MATR,chronos2,el150800460513,429,in time,370,59
+MATR,chronos2,el150800460518,300,in time,240,60
+MATR,chronos2,el150800460528,535,in time,460,75
+MATR,chronos2,el150800460599,713,in time,650,63
+MATR,chronos2,el150800460602,438,in time,390,48
+MATR,chronos2,el150800460603,489,in time,430,59
+MATR,chronos2,el150800460604,498,in time,430,68
+MATR,chronos2,el150800460610,509,in time,440,69
+MATR,chronos2,el150800460611,461,in time,410,51
+MATR,chronos2,el150800460628,463,in time,410,53
+MATR,chronos2,el150800460631,519,in time,460,59
+MATR,chronos2,el150800460634,511,in time,460,51
+MATR,chronos2,el150800460635,480,in time,420,60
+MATR,chronos2,el150800460649,465,in time,410,55
+MATR,chronos2,el150800460652,502,in time,450,52
+MATR,chronos2,el150800460673,335,in time,290,45
+MATR,chronos2,el150800460678,429,in time,380,49
+MATR,chronos2,el150800463208,483,in time,430,53
+MATR,chronos2,el150800737229,667,in time,620,47
+MATR,chronos2,el150800737234,541,in time,480,61
+MATR,chronos2,el150800737259,989,in time,890,99
+MATR,chronos2,el150800737270,1039,in time,960,79
+MATR,chronos2,el150800737274,1146,early,1020,126
+MATR,chronos2,el150800737275,1155,early,1010,145
+MATR,chronos2,el150800737277,1078,early,960,118
+MATR,chronos2,el150800737280,1115,early,1010,105
+MATR,chronos2,el150800737285,1002,in time,930,72
+MATR,chronos2,el150800737287,1028,early,910,118
+MATR,chronos2,el150800737304,1284,early,1160,124
+MATR,chronos2,el150800737313,1063,early,960,103
+MATR,chronos2,el150800737314,932,in time,860,72
+MATR,chronos2,el150800737329,1009,in time,930,79
+MATR,chronos2,el150800737350,1158,early,1000,158
+MATR,chronos2,el150800737361,1156,in time,1080,76
+MATR,chronos2,el150800737364,1390,in time,1330,60
+MATR,chronos2,el150800737366,772,in time,720,52
+MATR,chronos2,el150800737367,1046,early,940,106
+MATR,chronos2,el150800737378,1315,early,1160,155
+MATR,chronos2,el150800737386,876,in time,810,66
+MATR,chronos2,el150800737387,858,in time,790,68
+MATR,chronos2,el150800739484,1801,in time,1720,81
+MATR,last,EL150800453113,718,missed,,
+MATR,last,EL150800453240,690,missed,,
+MATR,last,EL150800453773,616,missed,,
+MATR,last,EL150800460506,703,missed,,
+MATR,last,EL150800460507,859,missed,,
+MATR,last,EL150800460514,1851,missed,,
+MATR,last,EL150800460522,856,missed,,
+MATR,last,EL150800460601,647,missed,,
+MATR,last,EL150800460615,708,missed,,
+MATR,last,EL150800460642,624,missed,,
+MATR,last,EL150800460644,916,missed,,
+MATR,last,EL150800460647,1050,missed,,
+MATR,last,EL150800460653,861,missed,,
+MATR,last,EL150800460656,598,missed,,
+MATR,last,EL150800460659,869,missed,,
+MATR,last,EL150800463229,965,missed,,
+MATR,last,EL150800463886,635,missed,,
+MATR,last,EL150800464883,1073,missed,,
+MATR,last,EL150800464977,1433,missed,,
+MATR,last,EL150800465027,869,missed,,
+MATR,last,el150800460478,494,missed,,
+MATR,last,el150800460480,487,missed,,
+MATR,last,el150800460492,499,missed,,
+MATR,last,el150800460498,462,missed,,
+MATR,last,el150800460513,429,missed,,
+MATR,last,el150800460518,300,missed,,
+MATR,last,el150800460528,535,missed,,
+MATR,last,el150800460599,713,missed,,
+MATR,last,el150800460602,438,missed,,
+MATR,last,el150800460603,489,missed,,
+MATR,last,el150800460604,498,missed,,
+MATR,last,el150800460610,509,missed,,
+MATR,last,el150800460611,461,missed,,
+MATR,last,el150800460628,463,missed,,
+MATR,last,el150800460631,519,missed,,
+MATR,last,el150800460634,511,missed,,
+MATR,last,el150800460635,480,missed,,
+MATR,last,el150800460649,465,missed,,
+MATR,last,el150800460652,502,missed,,
+MATR,last,el150800460673,335,missed,,
+MATR,last,el150800460678,429,missed,,
+MATR,last,el150800463208,483,missed,,
+MATR,last,el150800737229,667,missed,,
+MATR,last,el150800737234,541,missed,,
+MATR,last,el150800737259,989,missed,,
+MATR,last,el150800737270,1039,missed,,
+MATR,last,el150800737274,1146,missed,,
+MATR,last,el150800737275,1155,missed,,
+MATR,last,el150800737277,1078,missed,,
+MATR,last,el150800737280,1115,missed,,
+MATR,last,el150800737285,1002,missed,,
+MATR,last,el150800737287,1028,missed,,
+MATR,last,el150800737304,1284,missed,,
+MATR,last,el150800737313,1063,missed,,
+MATR,last,el150800737314,932,missed,,
+MATR,last,el150800737329,1009,missed,,
+MATR,last,el150800737350,1158,missed,,
+MATR,last,el150800737361,1156,missed,,
+MATR,last,el150800737364,1390,missed,,
+MATR,last,el150800737366,772,missed,,
+MATR,last,el150800737367,1046,missed,,
+MATR,last,el150800737378,1315,missed,,
+MATR,last,el150800737386,876,missed,,
+MATR,last,el150800737387,858,missed,,
+MATR,last,el150800739484,1801,missed,,
+MATR,line,EL150800453113,718,in time,670,48
+MATR,line,EL150800453240,690,in time,650,40
+MATR,line,EL150800453773,616,in time,570,46
+MATR,line,EL150800460506,703,in time,650,53
+MATR,line,EL150800460507,859,in time,790,69
+MATR,line,EL150800460514,1851,in time,1790,61
+MATR,line,EL150800460522,856,in time,800,56
+MATR,line,EL150800460601,647,in time,600,47
+MATR,line,EL150800460615,708,in time,660,48
+MATR,line,EL150800460642,624,in time,580,44
+MATR,line,EL150800460644,916,in time,850,66
+MATR,line,EL150800460647,1050,in time,990,60
+MATR,line,EL150800460653,861,in time,800,61
+MATR,line,EL150800460656,598,in time,550,48
+MATR,line,EL150800460659,869,in time,810,59
+MATR,line,EL150800463229,965,in time,910,55
+MATR,line,EL150800463886,635,in time,610,25
+MATR,line,EL150800464883,1073,in time,1030,43
+MATR,line,EL150800464977,1433,in time,1340,93
+MATR,line,EL150800465027,869,in time,820,49
+MATR,line,el150800460478,494,in time,470,24
+MATR,line,el150800460480,487,in time,460,27
+MATR,line,el150800460492,499,late,480,19
+MATR,line,el150800460498,462,in time,440,22
+MATR,line,el150800460513,429,late,410,19
+MATR,line,el150800460518,300,in time,250,50
+MATR,line,el150800460528,535,in time,500,35
+MATR,line,el150800460599,713,in time,680,33
+MATR,line,el150800460602,438,late,420,18
+MATR,line,el150800460603,489,in time,460,29
+MATR,line,el150800460604,498,in time,470,28
+MATR,line,el150800460610,509,in time,480,29
+MATR,line,el150800460611,461,in time,440,21
+MATR,line,el150800460628,463,in time,440,23
+MATR,line,el150800460631,519,in time,490,29
+MATR,line,el150800460634,511,in time,470,41
+MATR,line,el150800460635,480,in time,450,30
+MATR,line,el150800460649,465,late,450,15
+MATR,line,el150800460652,502,in time,470,32
+MATR,line,el150800460673,335,in time,290,45
+MATR,line,el150800460678,429,late,410,19
+MATR,line,el150800463208,483,in time,450,33
+MATR,line,el150800737229,667,in time,600,67
+MATR,line,el150800737234,541,in time,500,41
+MATR,line,el150800737259,989,in time,950,39
+MATR,line,el150800737270,1039,in time,990,49
+MATR,line,el150800737274,1146,in time,1070,76
+MATR,line,el150800737275,1155,in time,1080,75
+MATR,line,el150800737277,1078,in time,1010,68
+MATR,line,el150800737280,1115,in time,1060,55
+MATR,line,el150800737285,1002,in time,980,22
+MATR,line,el150800737287,1028,in time,970,58
+MATR,line,el150800737304,1284,in time,1230,54
+MATR,line,el150800737313,1063,in time,1010,53
+MATR,line,el150800737314,932,in time,890,42
+MATR,line,el150800737329,1009,in time,970,39
+MATR,line,el150800737350,1158,in time,1070,88
+MATR,line,el150800737361,1156,in time,1120,36
+MATR,line,el150800737364,1390,in time,1350,40
+MATR,line,el150800737366,772,in time,750,22
+MATR,line,el150800737367,1046,in time,1000,46
+MATR,line,el150800737378,1315,in time,1240,75
+MATR,line,el150800737386,876,in time,840,36
+MATR,line,el150800737387,858,in time,820,38
+MATR,line,el150800739484,1801,in time,1730,71
+MATR,timesfm25,EL150800453113,718,in time,690,28
+MATR,timesfm25,EL150800453240,690,in time,640,50
+MATR,timesfm25,EL150800453773,616,in time,570,46
+MATR,timesfm25,EL150800460506,703,in time,640,63
+MATR,timesfm25,EL150800460507,859,in time,810,49
+MATR,timesfm25,EL150800460514,1851,in time,1800,51
+MATR,timesfm25,EL150800460522,856,in time,820,36
+MATR,timesfm25,EL150800460601,647,in time,590,57
+MATR,timesfm25,EL150800460615,708,in time,640,68
+MATR,timesfm25,EL150800460642,624,in time,560,64
+MATR,timesfm25,EL150800460644,916,in time,840,76
+MATR,timesfm25,EL150800460647,1050,in time,980,70
+MATR,timesfm25,EL150800460653,861,in time,830,31
+MATR,timesfm25,EL150800460656,598,in time,520,78
+MATR,timesfm25,EL150800460659,869,in time,790,79
+MATR,timesfm25,EL150800463229,965,in time,920,45
+MATR,timesfm25,EL150800463886,635,in time,610,25
+MATR,timesfm25,EL150800464883,1073,in time,1040,33
+MATR,timesfm25,EL150800464977,1433,in time,1360,73
+MATR,timesfm25,EL150800465027,869,in time,810,59
+MATR,timesfm25,el150800460478,494,in time,470,24
+MATR,timesfm25,el150800460480,487,in time,440,47
+MATR,timesfm25,el150800460492,499,in time,460,39
+MATR,timesfm25,el150800460498,462,late,450,12
+MATR,timesfm25,el150800460513,429,in time,400,29
+MATR,timesfm25,el150800460518,300,in time,250,50
+MATR,timesfm25,el150800460528,535,in time,490,45
+MATR,timesfm25,el150800460599,713,in time,650,63
+MATR,timesfm25,el150800460602,438,late,430,8
+MATR,timesfm25,el150800460603,489,late,480,9
+MATR,timesfm25,el150800460604,498,in time,470,28
+MATR,timesfm25,el150800460610,509,late,490,19
+MATR,timesfm25,el150800460611,461,in time,440,21
+MATR,timesfm25,el150800460628,463,late,460,3
+MATR,timesfm25,el150800460631,519,in time,480,39
+MATR,timesfm25,el150800460634,511,in time,450,61
+MATR,timesfm25,el150800460635,480,in time,460,20
+MATR,timesfm25,el150800460649,465,late,450,15
+MATR,timesfm25,el150800460652,502,late,490,12
+MATR,timesfm25,el150800460673,335,in time,290,45
+MATR,timesfm25,el150800460678,429,late,410,19
+MATR,timesfm25,el150800463208,483,in time,460,23
+MATR,timesfm25,el150800737229,667,in time,620,47
+MATR,timesfm25,el150800737234,541,in time,480,61
+MATR,timesfm25,el150800737259,989,in time,930,59
+MATR,timesfm25,el150800737270,1039,in time,990,49
+MATR,timesfm25,el150800737274,1146,in time,1050,96
+MATR,timesfm25,el150800737275,1155,in time,1080,75
+MATR,timesfm25,el150800737277,1078,in time,1010,68
+MATR,timesfm25,el150800737280,1115,in time,1040,75
+MATR,timesfm25,el150800737285,1002,in time,980,22
+MATR,timesfm25,el150800737287,1028,in time,960,68
+MATR,timesfm25,el150800737304,1284,in time,1200,84
+MATR,timesfm25,el150800737313,1063,in time,1000,63
+MATR,timesfm25,el150800737314,932,in time,900,32
+MATR,timesfm25,el150800737329,1009,late,990,19
+MATR,timesfm25,el150800737350,1158,in time,1100,58
+MATR,timesfm25,el150800737361,1156,in time,1130,26
+MATR,timesfm25,el150800737364,1390,in time,1330,60
+MATR,timesfm25,el150800737366,772,in time,730,42
+MATR,timesfm25,el150800737367,1046,in time,990,56
+MATR,timesfm25,el150800737378,1315,in time,1250,65
+MATR,timesfm25,el150800737386,876,late,860,16
+MATR,timesfm25,el150800737387,858,in time,830,28
+MATR,timesfm25,el150800739484,1801,in time,1720,81
+MATR,tirex2,EL150800453113,718,in time,660,58
+MATR,tirex2,EL150800453240,690,in time,640,50
+MATR,tirex2,EL150800453773,616,in time,560,56
+MATR,tirex2,EL150800460506,703,in time,640,63
+MATR,tirex2,EL150800460507,859,in time,780,79
+MATR,tirex2,EL150800460514,1851,in time,1810,41
+MATR,tirex2,EL150800460522,856,in time,780,76
+MATR,tirex2,EL150800460601,647,in time,590,57
+MATR,tirex2,EL150800460615,708,in time,650,58
+MATR,tirex2,EL150800460642,624,in time,560,64
+MATR,tirex2,EL150800460644,916,in time,850,66
+MATR,tirex2,EL150800460647,1050,in time,980,70
+MATR,tirex2,EL150800460653,861,in time,790,71
+MATR,tirex2,EL150800460656,598,in time,540,58
+MATR,tirex2,EL150800460659,869,in time,800,69
+MATR,tirex2,EL150800463229,965,in time,900,65
+MATR,tirex2,EL150800463886,635,in time,590,45
+MATR,tirex2,EL150800464883,1073,in time,1010,63
+MATR,tirex2,EL150800464977,1433,in time,1360,73
+MATR,tirex2,EL150800465027,869,in time,800,69
+MATR,tirex2,el150800460478,494,in time,460,34
+MATR,tirex2,el150800460480,487,in time,430,57
+MATR,tirex2,el150800460492,499,in time,460,39
+MATR,tirex2,el150800460498,462,in time,420,42
+MATR,tirex2,el150800460513,429,in time,390,39
+MATR,tirex2,el150800460518,300,in time,250,50
+MATR,tirex2,el150800460528,535,in time,480,55
+MATR,tirex2,el150800460599,713,in time,650,63
+MATR,tirex2,el150800460602,438,in time,400,38
+MATR,tirex2,el150800460603,489,in time,440,49
+MATR,tirex2,el150800460604,498,in time,450,48
+MATR,tirex2,el150800460610,509,in time,470,39
+MATR,tirex2,el150800460611,461,in time,410,51
+MATR,tirex2,el150800460628,463,in time,420,43
+MATR,tirex2,el150800460631,519,in time,480,39
+MATR,tirex2,el150800460634,511,in time,460,51
+MATR,tirex2,el150800460635,480,in time,430,50
+MATR,tirex2,el150800460649,465,in time,430,35
+MATR,tirex2,el150800460652,502,in time,450,52
+MATR,tirex2,el150800460673,335,in time,280,55
+MATR,tirex2,el150800460678,429,in time,390,39
+MATR,tirex2,el150800463208,483,in time,420,63
+MATR,tirex2,el150800737229,667,in time,610,57
+MATR,tirex2,el150800737234,541,in time,480,61
+MATR,tirex2,el150800737259,989,in time,930,59
+MATR,tirex2,el150800737270,1039,in time,970,69
+MATR,tirex2,el150800737274,1146,in time,1050,96
+MATR,tirex2,el150800737275,1155,in time,1070,85
+MATR,tirex2,el150800737277,1078,in time,990,88
+MATR,tirex2,el150800737280,1115,in time,1040,75
+MATR,tirex2,el150800737285,1002,in time,960,42
+MATR,tirex2,el150800737287,1028,in time,960,68
+MATR,tirex2,el150800737304,1284,in time,1210,74
+MATR,tirex2,el150800737313,1063,in time,980,83
+MATR,tirex2,el150800737314,932,in time,870,62
+MATR,tirex2,el150800737329,1009,in time,950,59
+MATR,tirex2,el150800737350,1158,in time,1080,78
+MATR,tirex2,el150800737361,1156,in time,1080,76
+MATR,tirex2,el150800737364,1390,in time,1310,80
+MATR,tirex2,el150800737366,772,in time,730,42
+MATR,tirex2,el150800737367,1046,in time,980,66
+MATR,tirex2,el150800737378,1315,in time,1240,75
+MATR,tirex2,el150800737386,876,in time,820,56
+MATR,tirex2,el150800737387,858,in time,800,58
+MATR,tirex2,el150800739484,1801,in time,1720,81
+MATR,toto2-22m,EL150800453113,718,in time,620,98
+MATR,toto2-22m,EL150800453240,690,in time,610,80
+MATR,toto2-22m,EL150800453773,616,in time,520,96
+MATR,toto2-22m,EL150800460506,703,in time,610,93
+MATR,toto2-22m,EL150800460507,859,early,750,109
+MATR,toto2-22m,EL150800460514,1851,in time,1800,51
+MATR,toto2-22m,EL150800460522,856,early,740,116
+MATR,toto2-22m,EL150800460601,647,in time,550,97
+MATR,toto2-22m,EL150800460615,708,in time,610,98
+MATR,toto2-22m,EL150800460642,624,in time,530,94
+MATR,toto2-22m,EL150800460644,916,early,810,106
+MATR,toto2-22m,EL150800460647,1050,in time,970,80
+MATR,toto2-22m,EL150800460653,861,early,750,111
+MATR,toto2-22m,EL150800460656,598,in time,510,88
+MATR,toto2-22m,EL150800460659,869,in time,770,99
+MATR,toto2-22m,EL150800463229,965,in time,880,85
+MATR,toto2-22m,EL150800463886,635,in time,570,65
+MATR,toto2-22m,EL150800464883,1073,in time,1000,73
+MATR,toto2-22m,EL150800464977,1433,in time,1370,63
+MATR,toto2-22m,EL150800465027,869,in time,780,89
+MATR,toto2-22m,el150800460478,494,in time,440,54
+MATR,toto2-22m,el150800460480,487,in time,430,57
+MATR,toto2-22m,el150800460492,499,in time,430,69
+MATR,toto2-22m,el150800460498,462,in time,390,72
+MATR,toto2-22m,el150800460513,429,in time,370,59
+MATR,toto2-22m,el150800460518,300,in time,230,70
+MATR,toto2-22m,el150800460528,535,in time,460,75
+MATR,toto2-22m,el150800460599,713,in time,640,73
+MATR,toto2-22m,el150800460602,438,in time,380,58
+MATR,toto2-22m,el150800460603,489,in time,420,69
+MATR,toto2-22m,el150800460604,498,in time,430,68
+MATR,toto2-22m,el150800460610,509,in time,460,49
+MATR,toto2-22m,el150800460611,461,in time,400,61
+MATR,toto2-22m,el150800460628,463,in time,400,63
+MATR,toto2-22m,el150800460631,519,in time,460,59
+MATR,toto2-22m,el150800460634,511,in time,450,61
+MATR,toto2-22m,el150800460635,480,in time,410,70
+MATR,toto2-22m,el150800460649,465,in time,400,65
+MATR,toto2-22m,el150800460652,502,in time,440,62
+MATR,toto2-22m,el150800460673,335,in time,290,45
+MATR,toto2-22m,el150800460678,429,in time,370,59
+MATR,toto2-22m,el150800463208,483,in time,420,63
+MATR,toto2-22m,el150800737229,667,in time,620,47
+MATR,toto2-22m,el150800737234,541,in time,480,61
+MATR,toto2-22m,el150800737259,989,in time,900,89
+MATR,toto2-22m,el150800737270,1039,in time,940,99
+MATR,toto2-22m,el150800737274,1146,early,1030,116
+MATR,toto2-22m,el150800737275,1155,in time,1080,75
+MATR,toto2-22m,el150800737277,1078,early,960,118
+MATR,toto2-22m,el150800737280,1115,early,1010,105
+MATR,toto2-22m,el150800737285,1002,in time,940,62
+MATR,toto2-22m,el150800737287,1028,in time,940,88
+MATR,toto2-22m,el150800737304,1284,in time,1200,84
+MATR,toto2-22m,el150800737313,1063,early,960,103
+MATR,toto2-22m,el150800737314,932,in time,850,82
+MATR,toto2-22m,el150800737329,1009,in time,930,79
+MATR,toto2-22m,el150800737350,1158,in time,1100,58
+MATR,toto2-22m,el150800737361,1156,in time,1080,76
+MATR,toto2-22m,el150800737364,1390,in time,1330,60
+MATR,toto2-22m,el150800737366,772,in time,720,52
+MATR,toto2-22m,el150800737367,1046,in time,950,96
+MATR,toto2-22m,el150800737378,1315,in time,1250,65
+MATR,toto2-22m,el150800737386,876,in time,800,76
+MATR,toto2-22m,el150800737387,858,in time,780,78
+MATR,toto2-22m,el150800739484,1801,in time,1720,81
+HUST,chronos2,1-2,2679,in time,2600,79
+HUST,chronos2,1-3,1859,in time,1780,79
+HUST,chronos2,1-6,1144,in time,1050,94
+HUST,chronos2,1-7,1679,in time,1580,99
+HUST,chronos2,1-8,2286,in time,2190,96
+HUST,chronos2,10-3,1849,in time,1770,79
+HUST,chronos2,10-5,2031,in time,1940,91
+HUST,chronos2,10-6,2286,in time,2210,76
+HUST,chronos2,10-7,1784,in time,1700,84
+HUST,chronos2,10-8,1401,in time,1320,81
+HUST,chronos2,2-2,2652,in time,2580,72
+HUST,chronos2,2-3,1752,in time,1680,72
+HUST,chronos2,2-4,1500,in time,1410,90
+HUST,chronos2,2-6,1573,in time,1480,93
+HUST,chronos2,2-7,2203,in time,2130,73
+HUST,chronos2,3-1,1939,in time,1840,99
+HUST,chronos2,3-2,2284,in time,2200,84
+HUST,chronos2,3-3,1650,in time,1560,90
+HUST,chronos2,3-4,1767,in time,1700,67
+HUST,chronos2,3-5,2658,in time,2570,88
+HUST,chronos2,4-1,2218,in time,2150,68
+HUST,chronos2,4-2,1783,in time,1690,93
+HUST,chronos2,4-5,1562,in time,1480,82
+HUST,chronos2,4-6,1381,in time,1310,71
+HUST,chronos2,4-7,2217,in time,2140,77
+HUST,chronos2,5-1,2508,in time,2430,78
+HUST,chronos2,5-2,1927,in time,1840,87
+HUST,chronos2,5-3,2690,in time,2610,80
+HUST,chronos2,5-4,1963,in time,1890,73
+HUST,chronos2,5-6,2461,in time,2380,81
+HUST,chronos2,6-1,1610,in time,1510,100
+HUST,chronos2,6-2,1909,in time,1830,79
+HUST,chronos2,6-4,1718,in time,1640,78
+HUST,chronos2,6-6,2469,in time,2380,89
+HUST,chronos2,6-8,2451,in time,2370,81
+HUST,chronos2,7-1,1691,in time,1610,81
+HUST,chronos2,7-3,1296,early,1190,106
+HUST,chronos2,7-4,1394,in time,1300,94
+HUST,chronos2,7-6,1420,in time,1330,90
+HUST,chronos2,7-7,1686,in time,1600,86
+HUST,chronos2,8-1,1309,in time,1210,99
+HUST,chronos2,8-2,2042,in time,1970,72
+HUST,chronos2,8-4,1886,in time,1790,96
+HUST,chronos2,8-5,1349,in time,1250,99
+HUST,chronos2,8-6,2366,in time,2290,76
+HUST,chronos2,9-1,2058,in time,1970,88
+HUST,chronos2,9-3,1906,in time,1820,86
+HUST,chronos2,9-5,2169,in time,2090,79
+HUST,chronos2,9-6,1743,in time,1650,93
+HUST,chronos2,9-8,2309,in time,2230,79
+HUST,last,1-2,2679,missed,,
+HUST,last,1-3,1859,missed,,
+HUST,last,1-6,1144,missed,,
+HUST,last,1-7,1679,missed,,
+HUST,last,1-8,2286,missed,,
+HUST,last,10-3,1849,missed,,
+HUST,last,10-5,2031,missed,,
+HUST,last,10-6,2286,missed,,
+HUST,last,10-7,1784,missed,,
+HUST,last,10-8,1401,missed,,
+HUST,last,2-2,2652,missed,,
+HUST,last,2-3,1752,missed,,
+HUST,last,2-4,1500,missed,,
+HUST,last,2-6,1573,missed,,
+HUST,last,2-7,2203,missed,,
+HUST,last,3-1,1939,missed,,
+HUST,last,3-2,2284,missed,,
+HUST,last,3-3,1650,missed,,
+HUST,last,3-4,1767,missed,,
+HUST,last,3-5,2658,missed,,
+HUST,last,4-1,2218,missed,,
+HUST,last,4-2,1783,missed,,
+HUST,last,4-5,1562,missed,,
+HUST,last,4-6,1381,missed,,
+HUST,last,4-7,2217,missed,,
+HUST,last,5-1,2508,missed,,
+HUST,last,5-2,1927,missed,,
+HUST,last,5-3,2690,missed,,
+HUST,last,5-4,1963,missed,,
+HUST,last,5-6,2461,missed,,
+HUST,last,6-1,1610,missed,,
+HUST,last,6-2,1909,missed,,
+HUST,last,6-4,1718,missed,,
+HUST,last,6-6,2469,missed,,
+HUST,last,6-8,2451,missed,,
+HUST,last,7-1,1691,missed,,
+HUST,last,7-3,1296,missed,,
+HUST,last,7-4,1394,missed,,
+HUST,last,7-6,1420,missed,,
+HUST,last,7-7,1686,missed,,
+HUST,last,8-1,1309,missed,,
+HUST,last,8-2,2042,missed,,
+HUST,last,8-4,1886,missed,,
+HUST,last,8-5,1349,missed,,
+HUST,last,8-6,2366,missed,,
+HUST,last,9-1,2058,missed,,
+HUST,last,9-3,1906,missed,,
+HUST,last,9-5,2169,missed,,
+HUST,last,9-6,1743,missed,,
+HUST,last,9-8,2309,missed,,
+HUST,line,1-2,2679,in time,2590,89
+HUST,line,1-3,1859,in time,1770,89
+HUST,line,1-6,1144,in time,1060,84
+HUST,line,1-7,1679,in time,1590,89
+HUST,line,1-8,2286,in time,2200,86
+HUST,line,10-3,1849,in time,1780,69
+HUST,line,10-5,2031,in time,1950,81
+HUST,line,10-6,2286,in time,2200,86
+HUST,line,10-7,1784,in time,1700,84
+HUST,line,10-8,1401,in time,1320,81
+HUST,line,2-2,2652,in time,2570,82
+HUST,line,2-3,1752,in time,1660,92
+HUST,line,2-4,1500,in time,1420,80
+HUST,line,2-6,1573,in time,1490,83
+HUST,line,2-7,2203,in time,2130,73
+HUST,line,3-1,1939,in time,1850,89
+HUST,line,3-2,2284,in time,2200,84
+HUST,line,3-3,1650,in time,1570,80
+HUST,line,3-4,1767,in time,1700,67
+HUST,line,3-5,2658,in time,2560,98
+HUST,line,4-1,2218,in time,2150,68
+HUST,line,4-2,1783,in time,1700,83
+HUST,line,4-5,1562,in time,1480,82
+HUST,line,4-6,1381,in time,1310,71
+HUST,line,4-7,2217,in time,2130,87
+HUST,line,5-1,2508,in time,2420,88
+HUST,line,5-2,1927,in time,1840,87
+HUST,line,5-3,2690,in time,2610,80
+HUST,line,5-4,1963,in time,1870,93
+HUST,line,5-6,2461,in time,2370,91
+HUST,line,6-1,1610,in time,1520,90
+HUST,line,6-2,1909,in time,1830,79
+HUST,line,6-4,1718,in time,1640,78
+HUST,line,6-6,2469,in time,2380,89
+HUST,line,6-8,2451,in time,2360,91
+HUST,line,7-1,1691,in time,1610,81
+HUST,line,7-3,1296,in time,1210,86
+HUST,line,7-4,1394,in time,1310,84
+HUST,line,7-6,1420,in time,1340,80
+HUST,line,7-7,1686,in time,1600,86
+HUST,line,8-1,1309,in time,1220,89
+HUST,line,8-2,2042,in time,1950,92
+HUST,line,8-4,1886,in time,1800,86
+HUST,line,8-5,1349,in time,1260,89
+HUST,line,8-6,2366,in time,2270,96
+HUST,line,9-1,2058,in time,1980,78
+HUST,line,9-3,1906,in time,1820,86
+HUST,line,9-5,2169,in time,2090,79
+HUST,line,9-6,1743,in time,1660,83
+HUST,line,9-8,2309,in time,2230,79
+HUST,quad,1-2,2679,in time,2600,79
+HUST,quad,1-3,1859,in time,1780,79
+HUST,quad,1-6,1144,in time,1050,94
+HUST,quad,1-7,1679,in time,1590,89
+HUST,quad,1-8,2286,in time,2200,86
+HUST,quad,10-3,1849,in time,1770,79
+HUST,quad,10-5,2031,in time,1950,81
+HUST,quad,10-6,2286,in time,2200,86
+HUST,quad,10-7,1784,in time,1690,94
+HUST,quad,10-8,1401,in time,1320,81
+HUST,quad,2-2,2652,in time,2570,82
+HUST,quad,2-3,1752,in time,1660,92
+HUST,quad,2-4,1500,in time,1410,90
+HUST,quad,2-6,1573,in time,1490,83
+HUST,quad,2-7,2203,in time,2130,73
+HUST,quad,3-1,1939,in time,1850,89
+HUST,quad,3-2,2284,in time,2200,84
+HUST,quad,3-3,1650,in time,1570,80
+HUST,quad,3-4,1767,in time,1690,77
+HUST,quad,3-5,2658,in time,2570,88
+HUST,quad,4-1,2218,in time,2140,78
+HUST,quad,4-2,1783,in time,1700,83
+HUST,quad,4-5,1562,in time,1480,82
+HUST,quad,4-6,1381,in time,1300,81
+HUST,quad,4-7,2217,in time,2140,77
+HUST,quad,5-1,2508,in time,2430,78
+HUST,quad,5-2,1927,in time,1850,77
+HUST,quad,5-3,2690,in time,2600,90
+HUST,quad,5-4,1963,in time,1870,93
+HUST,quad,5-6,2461,in time,2370,91
+HUST,quad,6-1,1610,in time,1530,80
+HUST,quad,6-2,1909,in time,1820,89
+HUST,quad,6-4,1718,in time,1640,78
+HUST,quad,6-6,2469,in time,2390,79
+HUST,quad,6-8,2451,in time,2360,91
+HUST,quad,7-1,1691,in time,1610,81
+HUST,quad,7-3,1296,early,1190,106
+HUST,quad,7-4,1394,in time,1300,94
+HUST,quad,7-6,1420,in time,1330,90
+HUST,quad,7-7,1686,in time,1590,96
+HUST,quad,8-1,1309,in time,1220,89
+HUST,quad,8-2,2042,in time,1950,92
+HUST,quad,8-4,1886,in time,1810,76
+HUST,quad,8-5,1349,in time,1260,89
+HUST,quad,8-6,2366,in time,2280,86
+HUST,quad,9-1,2058,in time,1970,88
+HUST,quad,9-3,1906,in time,1820,86
+HUST,quad,9-5,2169,in time,2090,79
+HUST,quad,9-6,1743,in time,1660,83
+HUST,quad,9-8,2309,in time,2230,79
+HUST,timesfm25,1-2,2679,in time,2590,89
+HUST,timesfm25,1-3,1859,in time,1770,89
+HUST,timesfm25,1-6,1144,in time,1050,94
+HUST,timesfm25,1-7,1679,in time,1590,89
+HUST,timesfm25,1-8,2286,in time,2200,86
+HUST,timesfm25,10-3,1849,in time,1770,79
+HUST,timesfm25,10-5,2031,in time,1940,91
+HUST,timesfm25,10-6,2286,in time,2200,86
+HUST,timesfm25,10-7,1784,in time,1700,84
+HUST,timesfm25,10-8,1401,in time,1320,81
+HUST,timesfm25,2-2,2652,in time,2570,82
+HUST,timesfm25,2-3,1752,in time,1660,92
+HUST,timesfm25,2-4,1500,in time,1410,90
+HUST,timesfm25,2-6,1573,in time,1490,83
+HUST,timesfm25,2-7,2203,in time,2130,73
+HUST,timesfm25,3-1,1939,in time,1850,89
+HUST,timesfm25,3-2,2284,in time,2200,84
+HUST,timesfm25,3-3,1650,in time,1560,90
+HUST,timesfm25,3-4,1767,in time,1690,77
+HUST,timesfm25,3-5,2658,in time,2570,88
+HUST,timesfm25,4-1,2218,in time,2150,68
+HUST,timesfm25,4-2,1783,in time,1690,93
+HUST,timesfm25,4-5,1562,in time,1470,92
+HUST,timesfm25,4-6,1381,in time,1300,81
+HUST,timesfm25,4-7,2217,in time,2130,87
+HUST,timesfm25,5-1,2508,in time,2420,88
+HUST,timesfm25,5-2,1927,in time,1840,87
+HUST,timesfm25,5-3,2690,in time,2600,90
+HUST,timesfm25,5-4,1963,in time,1870,93
+HUST,timesfm25,5-6,2461,in time,2370,91
+HUST,timesfm25,6-1,1610,in time,1510,100
+HUST,timesfm25,6-2,1909,in time,1820,89
+HUST,timesfm25,6-4,1718,in time,1630,88
+HUST,timesfm25,6-6,2469,in time,2380,89
+HUST,timesfm25,6-8,2451,in time,2360,91
+HUST,timesfm25,7-1,1691,in time,1610,81
+HUST,timesfm25,7-3,1296,early,1190,106
+HUST,timesfm25,7-4,1394,in time,1300,94
+HUST,timesfm25,7-6,1420,in time,1330,90
+HUST,timesfm25,7-7,1686,in time,1590,96
+HUST,timesfm25,8-1,1309,in time,1210,99
+HUST,timesfm25,8-2,2042,in time,1950,92
+HUST,timesfm25,8-4,1886,in time,1790,96
+HUST,timesfm25,8-5,1349,in time,1250,99
+HUST,timesfm25,8-6,2366,in time,2270,96
+HUST,timesfm25,9-1,2058,in time,1970,88
+HUST,timesfm25,9-3,1906,in time,1820,86
+HUST,timesfm25,9-5,2169,in time,2090,79
+HUST,timesfm25,9-6,1743,in time,1660,83
+HUST,timesfm25,9-8,2309,in time,2220,89
+HUST,tirex2,1-2,2679,missed,,
+HUST,tirex2,1-3,1859,in time,1770,89
+HUST,tirex2,1-6,1144,early,1030,114
+HUST,tirex2,1-7,1679,early,1560,119
+HUST,tirex2,1-8,2286,late,2270,16
+HUST,tirex2,10-3,1849,in time,1770,79
+HUST,tirex2,10-5,2031,early,1920,111
+HUST,tirex2,10-6,2286,in time,2240,46
+HUST,tirex2,10-7,1784,early,1670,114
+HUST,tirex2,10-8,1401,early,1290,111
+HUST,tirex2,2-2,2652,in time,2610,42
+HUST,tirex2,2-3,1752,early,1650,102
+HUST,tirex2,2-4,1500,early,1380,120
+HUST,tirex2,2-6,1573,early,1460,113
+HUST,tirex2,2-7,2203,in time,2130,73
+HUST,tirex2,3-1,1939,in time,1840,99
+HUST,tirex2,3-2,2284,in time,2240,44
+HUST,tirex2,3-3,1650,early,1540,110
+HUST,tirex2,3-4,1767,in time,1700,67
+HUST,tirex2,3-5,2658,missed,,
+HUST,tirex2,4-1,2218,in time,2170,48
+HUST,tirex2,4-2,1783,early,1660,123
+HUST,tirex2,4-5,1562,early,1440,122
+HUST,tirex2,4-6,1381,early,1280,101
+HUST,tirex2,4-7,2217,in time,2180,37
+HUST,tirex2,5-1,2508,late,2490,18
+HUST,tirex2,5-2,1927,in time,1850,77
+HUST,tirex2,5-3,2690,late,2680,10
+HUST,tirex2,5-4,1963,in time,1920,43
+HUST,tirex2,5-6,2461,late,2460,1
+HUST,tirex2,6-1,1610,in time,1510,100
+HUST,tirex2,6-2,1909,in time,1830,79
+HUST,tirex2,6-4,1718,in time,1630,88
+HUST,tirex2,6-6,2469,late,2460,9
+HUST,tirex2,6-8,2451,late,2450,1
+HUST,tirex2,7-1,1691,in time,1610,81
+HUST,tirex2,7-3,1296,early,1180,116
+HUST,tirex2,7-4,1394,early,1290,104
+HUST,tirex2,7-6,1420,early,1310,110
+HUST,tirex2,7-7,1686,early,1570,116
+HUST,tirex2,8-1,1309,early,1200,109
+HUST,tirex2,8-2,2042,in time,1950,92
+HUST,tirex2,8-4,1886,in time,1790,96
+HUST,tirex2,8-5,1349,early,1230,119
+HUST,tirex2,8-6,2366,in time,2330,36
+HUST,tirex2,9-1,2058,early,1950,108
+HUST,tirex2,9-3,1906,early,1800,106
+HUST,tirex2,9-5,2169,in time,2100,69
+HUST,tirex2,9-6,1743,early,1630,113
+HUST,tirex2,9-8,2309,in time,2270,39
+HUST,toto2-22m,1-2,2679,in time,2590,89
+HUST,toto2-22m,1-3,1859,in time,1780,79
+HUST,toto2-22m,1-6,1144,in time,1060,84
+HUST,toto2-22m,1-7,1679,in time,1590,89
+HUST,toto2-22m,1-8,2286,in time,2200,86
+HUST,toto2-22m,10-3,1849,in time,1770,79
+HUST,toto2-22m,10-5,2031,in time,1950,81
+HUST,toto2-22m,10-6,2286,in time,2200,86
+HUST,toto2-22m,10-7,1784,in time,1690,94
+HUST,toto2-22m,10-8,1401,in time,1320,81
+HUST,toto2-22m,2-2,2652,in time,2570,82
+HUST,toto2-22m,2-3,1752,in time,1670,82
+HUST,toto2-22m,2-4,1500,in time,1410,90
+HUST,toto2-22m,2-6,1573,in time,1490,83
+HUST,toto2-22m,2-7,2203,in time,2130,73
+HUST,toto2-22m,3-1,1939,in time,1850,89
+HUST,toto2-22m,3-2,2284,in time,2200,84
+HUST,toto2-22m,3-3,1650,in time,1560,90
+HUST,toto2-22m,3-4,1767,in time,1690,77
+HUST,toto2-22m,3-5,2658,in time,2560,98
+HUST,toto2-22m,4-1,2218,in time,2150,68
+HUST,toto2-22m,4-2,1783,in time,1700,83
+HUST,toto2-22m,4-5,1562,in time,1480,82
+HUST,toto2-22m,4-6,1381,in time,1300,81
+HUST,toto2-22m,4-7,2217,in time,2130,87
+HUST,toto2-22m,5-1,2508,in time,2420,88
+HUST,toto2-22m,5-2,1927,in time,1850,77
+HUST,toto2-22m,5-3,2690,in time,2600,90
+HUST,toto2-22m,5-4,1963,in time,1880,83
+HUST,toto2-22m,5-6,2461,in time,2370,91
+HUST,toto2-22m,6-1,1610,in time,1530,80
+HUST,toto2-22m,6-2,1909,in time,1820,89
+HUST,toto2-22m,6-4,1718,in time,1640,78
+HUST,toto2-22m,6-6,2469,in time,2380,89
+HUST,toto2-22m,6-8,2451,in time,2360,91
+HUST,toto2-22m,7-1,1691,in time,1610,81
+HUST,toto2-22m,7-3,1296,early,1190,106
+HUST,toto2-22m,7-4,1394,in time,1300,94
+HUST,toto2-22m,7-6,1420,in time,1330,90
+HUST,toto2-22m,7-7,1686,in time,1590,96
+HUST,toto2-22m,8-1,1309,in time,1210,99
+HUST,toto2-22m,8-2,2042,in time,1960,82
+HUST,toto2-22m,8-4,1886,in time,1810,76
+HUST,toto2-22m,8-5,1349,in time,1250,99
+HUST,toto2-22m,8-6,2366,in time,2280,86
+HUST,toto2-22m,9-1,2058,in time,1970,88
+HUST,toto2-22m,9-3,1906,in time,1810,96
+HUST,toto2-22m,9-5,2169,in time,2090,79
+HUST,toto2-22m,9-6,1743,in time,1660,83
+HUST,toto2-22m,9-8,2309,in time,2230,79
+Tongji,chronos2,NCA CY25-025_1 #3,213,in time,140,73
+Tongji,chronos2,NCA CY25-025_1 #6,197,in time,170,27
+Tongji,chronos2,NCA CY25-025_1 #7,201,in time,180,21
+Tongji,chronos2,NCA CY25-05_1 #10,174,in time,140,34
+Tongji,chronos2,NCA CY25-05_1 #11,130,in time,110,20
+Tongji,chronos2,NCA CY25-05_1 #12,127,late,110,17
+Tongji,chronos2,NCA CY25-05_1 #14,161,in time,130,31
+Tongji,chronos2,NCA CY25-05_1 #17,149,in time,120,29
+Tongji,chronos2,NCA CY25-05_1 #18,150,in time,120,30
+Tongji,chronos2,NCA CY25-05_1 #2,138,in time,110,28
+Tongji,chronos2,NCA CY25-05_1 #6,155,in time,130,25
+Tongji,chronos2,NCA CY25-05_1 #7,143,in time,110,33
+Tongji,chronos2,NCA CY25-1_1 #2,24,missed,,
+Tongji,chronos2,NCA CY25-1_1 #3,24,missed,,
+Tongji,chronos2,NCA CY25-1_1 #4,26,missed,,
+Tongji,chronos2,NCA CY25-1_1 #5,21,missed,,
+Tongji,chronos2,NCA CY25-1_1 #7,20,missed,,
+Tongji,chronos2,NCA CY35-05_1 #1,404,in time,340,64
+Tongji,chronos2,NCA CY35-05_1 #2,369,in time,310,59
+Tongji,chronos2,NCA CY45-05_1 #1,432,in time,370,62
+Tongji,chronos2,NCA CY45-05_1 #11,296,in time,230,66
+Tongji,chronos2,NCA CY45-05_1 #12,472,in time,400,72
+Tongji,chronos2,NCA CY45-05_1 #13,415,in time,350,65
+Tongji,chronos2,NCA CY45-05_1 #16,219,early,110,109
+Tongji,chronos2,NCA CY45-05_1 #17,183,in time,150,33
+Tongji,chronos2,NCA CY45-05_1 #18,322,in time,260,62
+Tongji,chronos2,NCA CY45-05_1 #23,451,in time,390,61
+Tongji,chronos2,NCA CY45-05_1 #26,355,in time,270,85
+Tongji,chronos2,NCM CY25-05_1 #12,196,in time,160,36
+Tongji,chronos2,NCM CY25-05_1 #13,321,in time,270,51
+Tongji,chronos2,NCM CY25-05_1 #15,228,in time,170,58
+Tongji,chronos2,NCM CY25-05_1 #16,247,in time,190,57
+Tongji,chronos2,NCM CY25-05_1 #5,339,in time,280,59
+Tongji,chronos2,NCM CY25-05_1 #9,308,in time,250,58
+Tongji,chronos2,NCM CY35-05_1 #1,419,in time,340,79
+Tongji,chronos2,NCM CY35-05_1 #3,472,in time,390,82
+Tongji,chronos2,NCM CY45-05_1 #12,435,in time,360,75
+Tongji,chronos2,NCM CY45-05_1 #14,387,in time,310,77
+Tongji,chronos2,NCM CY45-05_1 #18,384,in time,300,84
+Tongji,chronos2,NCM CY45-05_1 #19,407,in time,320,87
+Tongji,chronos2,NCM CY45-05_1 #20,394,in time,310,84
+Tongji,chronos2,NCM CY45-05_1 #21,435,in time,350,85
+Tongji,chronos2,NCM CY45-05_1 #22,409,in time,320,89
+Tongji,chronos2,NCM CY45-05_1 #24,423,in time,340,83
+Tongji,chronos2,NCM CY45-05_1 #25,453,in time,380,73
+Tongji,chronos2,NCM CY45-05_1 #26,407,in time,320,87
+Tongji,chronos2,NCM CY45-05_1 #28,414,in time,330,84
+Tongji,chronos2,NCM CY45-05_1 #8,399,in time,320,79
+Tongji,chronos2,NCM+NCA CY25-05_1 #1,481,in time,390,91
+Tongji,chronos2,NCM+NCA CY25-05_1 #2,458,in time,370,88
+Tongji,chronos2,NCM+NCA CY25-05_2 #2,435,in time,350,85
+Tongji,chronos2,NCM+NCA CY25-05_2 #3,470,in time,390,80
+Tongji,chronos2,NCM+NCA CY25-05_4 #1,482,in time,390,92
+Tongji,chronos2,NCM+NCA CY25-05_4 #3,452,in time,360,92
+Tongji,last,NCA CY25-025_1 #3,213,missed,,
+Tongji,last,NCA CY25-025_1 #6,197,missed,,
+Tongji,last,NCA CY25-025_1 #7,201,missed,,
+Tongji,last,NCA CY25-05_1 #10,174,missed,,
+Tongji,last,NCA CY25-05_1 #11,130,missed,,
+Tongji,last,NCA CY25-05_1 #12,127,missed,,
+Tongji,last,NCA CY25-05_1 #14,161,missed,,
+Tongji,last,NCA CY25-05_1 #17,149,missed,,
+Tongji,last,NCA CY25-05_1 #18,150,missed,,
+Tongji,last,NCA CY25-05_1 #2,138,missed,,
+Tongji,last,NCA CY25-05_1 #6,155,missed,,
+Tongji,last,NCA CY25-05_1 #7,143,missed,,
+Tongji,last,NCA CY25-1_1 #2,24,missed,,
+Tongji,last,NCA CY25-1_1 #3,24,missed,,
+Tongji,last,NCA CY25-1_1 #4,26,missed,,
+Tongji,last,NCA CY25-1_1 #5,21,missed,,
+Tongji,last,NCA CY25-1_1 #7,20,missed,,
+Tongji,last,NCA CY35-05_1 #1,404,missed,,
+Tongji,last,NCA CY35-05_1 #2,369,missed,,
+Tongji,last,NCA CY45-05_1 #1,432,missed,,
+Tongji,last,NCA CY45-05_1 #11,296,missed,,
+Tongji,last,NCA CY45-05_1 #12,472,missed,,
+Tongji,last,NCA CY45-05_1 #13,415,missed,,
+Tongji,last,NCA CY45-05_1 #16,219,missed,,
+Tongji,last,NCA CY45-05_1 #17,183,missed,,
+Tongji,last,NCA CY45-05_1 #18,322,missed,,
+Tongji,last,NCA CY45-05_1 #23,451,missed,,
+Tongji,last,NCA CY45-05_1 #26,355,missed,,
+Tongji,last,NCM CY25-05_1 #12,196,missed,,
+Tongji,last,NCM CY25-05_1 #13,321,missed,,
+Tongji,last,NCM CY25-05_1 #15,228,missed,,
+Tongji,last,NCM CY25-05_1 #16,247,missed,,
+Tongji,last,NCM CY25-05_1 #5,339,missed,,
+Tongji,last,NCM CY25-05_1 #9,308,missed,,
+Tongji,last,NCM CY35-05_1 #1,419,missed,,
+Tongji,last,NCM CY35-05_1 #3,472,missed,,
+Tongji,last,NCM CY45-05_1 #12,435,missed,,
+Tongji,last,NCM CY45-05_1 #14,387,missed,,
+Tongji,last,NCM CY45-05_1 #18,384,missed,,
+Tongji,last,NCM CY45-05_1 #19,407,missed,,
+Tongji,last,NCM CY45-05_1 #20,394,missed,,
+Tongji,last,NCM CY45-05_1 #21,435,missed,,
+Tongji,last,NCM CY45-05_1 #22,409,missed,,
+Tongji,last,NCM CY45-05_1 #24,423,missed,,
+Tongji,last,NCM CY45-05_1 #25,453,missed,,
+Tongji,last,NCM CY45-05_1 #26,407,missed,,
+Tongji,last,NCM CY45-05_1 #28,414,missed,,
+Tongji,last,NCM CY45-05_1 #8,399,missed,,
+Tongji,last,NCM+NCA CY25-05_1 #1,481,missed,,
+Tongji,last,NCM+NCA CY25-05_1 #2,458,missed,,
+Tongji,last,NCM+NCA CY25-05_2 #2,435,missed,,
+Tongji,last,NCM+NCA CY25-05_2 #3,470,missed,,
+Tongji,last,NCM+NCA CY25-05_4 #1,482,missed,,
+Tongji,last,NCM+NCA CY25-05_4 #3,452,missed,,
+Tongji,line,NCA CY25-025_1 #3,213,in time,120,93
+Tongji,line,NCA CY25-025_1 #6,197,late,180,17
+Tongji,line,NCA CY25-025_1 #7,201,in time,180,21
+Tongji,line,NCA CY25-05_1 #10,174,in time,110,64
+Tongji,line,NCA CY25-05_1 #11,130,in time,110,20
+Tongji,line,NCA CY25-05_1 #12,127,late,110,17
+Tongji,line,NCA CY25-05_1 #14,161,in time,110,51
+Tongji,line,NCA CY25-05_1 #17,149,in time,110,39
+Tongji,line,NCA CY25-05_1 #18,150,in time,110,40
+Tongji,line,NCA CY25-05_1 #2,138,in time,110,28
+Tongji,line,NCA CY25-05_1 #6,155,in time,130,25
+Tongji,line,NCA CY25-05_1 #7,143,in time,110,33
+Tongji,line,NCA CY25-1_1 #2,24,missed,,
+Tongji,line,NCA CY25-1_1 #3,24,missed,,
+Tongji,line,NCA CY25-1_1 #4,26,missed,,
+Tongji,line,NCA CY25-1_1 #5,21,missed,,
+Tongji,line,NCA CY25-1_1 #7,20,missed,,
+Tongji,line,NCA CY35-05_1 #1,404,in time,340,64
+Tongji,line,NCA CY35-05_1 #2,369,early,110,259
+Tongji,line,NCA CY45-05_1 #1,432,in time,360,72
+Tongji,line,NCA CY45-05_1 #11,296,early,110,186
+Tongji,line,NCA CY45-05_1 #12,472,in time,390,82
+Tongji,line,NCA CY45-05_1 #13,415,early,260,155
+Tongji,line,NCA CY45-05_1 #16,219,early,110,109
+Tongji,line,NCA CY45-05_1 #17,183,in time,110,73
+Tongji,line,NCA CY45-05_1 #18,322,early,110,212
+Tongji,line,NCA CY45-05_1 #23,451,in time,380,71
+Tongji,line,NCA CY45-05_1 #26,355,early,110,245
+Tongji,line,NCM CY25-05_1 #12,196,in time,130,66
+Tongji,line,NCM CY25-05_1 #13,321,in time,270,51
+Tongji,line,NCM CY25-05_1 #15,228,in time,190,38
+Tongji,line,NCM CY25-05_1 #16,247,in time,200,47
+Tongji,line,NCM CY25-05_1 #5,339,in time,290,49
+Tongji,line,NCM CY25-05_1 #9,308,in time,250,58
+Tongji,line,NCM CY35-05_1 #1,419,in time,320,99
+Tongji,line,NCM CY35-05_1 #3,472,early,370,102
+Tongji,line,NCM CY45-05_1 #12,435,in time,340,95
+Tongji,line,NCM CY45-05_1 #14,387,early,280,107
+Tongji,line,NCM CY45-05_1 #18,384,early,280,104
+Tongji,line,NCM CY45-05_1 #19,407,early,300,107
+Tongji,line,NCM CY45-05_1 #20,394,early,290,104
+Tongji,line,NCM CY45-05_1 #21,435,early,330,105
+Tongji,line,NCM CY45-05_1 #22,409,early,300,109
+Tongji,line,NCM CY45-05_1 #24,423,early,320,103
+Tongji,line,NCM CY45-05_1 #25,453,early,350,103
+Tongji,line,NCM CY45-05_1 #26,407,early,300,107
+Tongji,line,NCM CY45-05_1 #28,414,early,310,104
+Tongji,line,NCM CY45-05_1 #8,399,in time,300,99
+Tongji,line,NCM+NCA CY25-05_1 #1,481,early,380,101
+Tongji,line,NCM+NCA CY25-05_1 #2,458,in time,370,88
+Tongji,line,NCM+NCA CY25-05_2 #2,435,in time,350,85
+Tongji,line,NCM+NCA CY25-05_2 #3,470,in time,380,90
+Tongji,line,NCM+NCA CY25-05_4 #1,482,in time,390,92
+Tongji,line,NCM+NCA CY25-05_4 #3,452,early,350,102
+Tongji,quad,NCA CY25-025_1 #3,213,in time,140,73
+Tongji,quad,NCA CY25-025_1 #6,197,in time,170,27
+Tongji,quad,NCA CY25-025_1 #7,201,in time,170,31
+Tongji,quad,NCA CY25-05_1 #10,174,late,160,14
+Tongji,quad,NCA CY25-05_1 #11,130,in time,110,20
+Tongji,quad,NCA CY25-05_1 #12,127,late,110,17
+Tongji,quad,NCA CY25-05_1 #14,161,in time,140,21
+Tongji,quad,NCA CY25-05_1 #17,149,late,140,9
+Tongji,quad,NCA CY25-05_1 #18,150,late,140,10
+Tongji,quad,NCA CY25-05_1 #2,138,in time,110,28
+Tongji,quad,NCA CY25-05_1 #6,155,late,140,15
+Tongji,quad,NCA CY25-05_1 #7,143,late,130,13
+Tongji,quad,NCA CY25-1_1 #2,24,missed,,
+Tongji,quad,NCA CY25-1_1 #3,24,missed,,
+Tongji,quad,NCA CY25-1_1 #4,26,missed,,
+Tongji,quad,NCA CY25-1_1 #5,21,missed,,
+Tongji,quad,NCA CY25-1_1 #7,20,missed,,
+Tongji,quad,NCA CY35-05_1 #1,404,in time,320,84
+Tongji,quad,NCA CY35-05_1 #2,369,in time,280,89
+Tongji,quad,NCA CY45-05_1 #1,432,in time,350,82
+Tongji,quad,NCA CY45-05_1 #11,296,in time,230,66
+Tongji,quad,NCA CY45-05_1 #12,472,in time,390,82
+Tongji,quad,NCA CY45-05_1 #13,415,in time,360,55
+Tongji,quad,NCA CY45-05_1 #16,219,in time,140,79
+Tongji,quad,NCA CY45-05_1 #17,183,missed,,
+Tongji,quad,NCA CY45-05_1 #18,322,in time,250,72
+Tongji,quad,NCA CY45-05_1 #23,451,in time,380,71
+Tongji,quad,NCA CY45-05_1 #26,355,early,250,105
+Tongji,quad,NCM CY25-05_1 #12,196,in time,160,36
+Tongji,quad,NCM CY25-05_1 #13,321,in time,270,51
+Tongji,quad,NCM CY25-05_1 #15,228,in time,180,48
+Tongji,quad,NCM CY25-05_1 #16,247,in time,190,57
+Tongji,quad,NCM CY25-05_1 #5,339,in time,270,69
+Tongji,quad,NCM CY25-05_1 #9,308,in time,250,58
+Tongji,quad,NCM CY35-05_1 #1,419,in time,330,89
+Tongji,quad,NCM CY35-05_1 #3,472,in time,390,82
+Tongji,quad,NCM CY45-05_1 #12,435,in time,350,85
+Tongji,quad,NCM CY45-05_1 #14,387,in time,310,77
+Tongji,quad,NCM CY45-05_1 #18,384,in time,310,74
+Tongji,quad,NCM CY45-05_1 #19,407,in time,330,77
+Tongji,quad,NCM CY45-05_1 #20,394,in time,320,74
+Tongji,quad,NCM CY45-05_1 #21,435,in time,350,85
+Tongji,quad,NCM CY45-05_1 #22,409,in time,330,79
+Tongji,quad,NCM CY45-05_1 #24,423,in time,340,83
+Tongji,quad,NCM CY45-05_1 #25,453,in time,370,83
+Tongji,quad,NCM CY45-05_1 #26,407,in time,330,77
+Tongji,quad,NCM CY45-05_1 #28,414,in time,330,84
+Tongji,quad,NCM CY45-05_1 #8,399,in time,330,69
+Tongji,quad,NCM+NCA CY25-05_1 #1,481,early,360,121
+Tongji,quad,NCM+NCA CY25-05_1 #2,458,early,340,118
+Tongji,quad,NCM+NCA CY25-05_2 #2,435,in time,340,95
+Tongji,quad,NCM+NCA CY25-05_2 #3,470,early,360,110
+Tongji,quad,NCM+NCA CY25-05_4 #1,482,in time,420,62
+Tongji,quad,NCM+NCA CY25-05_4 #3,452,in time,360,92
+Tongji,timesfm25,NCA CY25-025_1 #3,213,in time,150,63
+Tongji,timesfm25,NCA CY25-025_1 #6,197,in time,160,37
+Tongji,timesfm25,NCA CY25-025_1 #7,201,in time,170,31
+Tongji,timesfm25,NCA CY25-05_1 #10,174,in time,140,34
+Tongji,timesfm25,NCA CY25-05_1 #11,130,in time,110,20
+Tongji,timesfm25,NCA CY25-05_1 #12,127,late,110,17
+Tongji,timesfm25,NCA CY25-05_1 #14,161,in time,130,31
+Tongji,timesfm25,NCA CY25-05_1 #17,149,in time,120,29
+Tongji,timesfm25,NCA CY25-05_1 #18,150,in time,130,20
+Tongji,timesfm25,NCA CY25-05_1 #2,138,in time,110,28
+Tongji,timesfm25,NCA CY25-05_1 #6,155,in time,120,35
+Tongji,timesfm25,NCA CY25-05_1 #7,143,in time,110,33
+Tongji,timesfm25,NCA CY25-1_1 #2,24,missed,,
+Tongji,timesfm25,NCA CY25-1_1 #3,24,missed,,
+Tongji,timesfm25,NCA CY25-1_1 #4,26,missed,,
+Tongji,timesfm25,NCA CY25-1_1 #5,21,missed,,
+Tongji,timesfm25,NCA CY25-1_1 #7,20,missed,,
+Tongji,timesfm25,NCA CY35-05_1 #1,404,in time,340,64
+Tongji,timesfm25,NCA CY35-05_1 #2,369,in time,320,49
+Tongji,timesfm25,NCA CY45-05_1 #1,432,in time,360,72
+Tongji,timesfm25,NCA CY45-05_1 #11,296,in time,250,46
+Tongji,timesfm25,NCA CY45-05_1 #12,472,in time,400,72
+Tongji,timesfm25,NCA CY45-05_1 #13,415,in time,350,65
+Tongji,timesfm25,NCA CY45-05_1 #16,219,in time,120,99
+Tongji,timesfm25,NCA CY45-05_1 #17,183,late,170,13
+Tongji,timesfm25,NCA CY45-05_1 #18,322,in time,280,42
+Tongji,timesfm25,NCA CY45-05_1 #23,451,in time,380,71
+Tongji,timesfm25,NCA CY45-05_1 #26,355,in time,290,65
+Tongji,timesfm25,NCM CY25-05_1 #12,196,in time,150,46
+Tongji,timesfm25,NCM CY25-05_1 #13,321,in time,270,51
+Tongji,timesfm25,NCM CY25-05_1 #15,228,late,210,18
+Tongji,timesfm25,NCM CY25-05_1 #16,247,in time,190,57
+Tongji,timesfm25,NCM CY25-05_1 #5,339,in time,290,49
+Tongji,timesfm25,NCM CY25-05_1 #9,308,in time,250,58
+Tongji,timesfm25,NCM CY35-05_1 #1,419,in time,350,69
+Tongji,timesfm25,NCM CY35-05_1 #3,472,in time,390,82
+Tongji,timesfm25,NCM CY45-05_1 #12,435,in time,360,75
+Tongji,timesfm25,NCM CY45-05_1 #14,387,in time,300,87
+Tongji,timesfm25,NCM CY45-05_1 #18,384,in time,310,74
+Tongji,timesfm25,NCM CY45-05_1 #19,407,in time,340,67
+Tongji,timesfm25,NCM CY45-05_1 #20,394,in time,320,74
+Tongji,timesfm25,NCM CY45-05_1 #21,435,in time,360,75
+Tongji,timesfm25,NCM CY45-05_1 #22,409,in time,340,69
+Tongji,timesfm25,NCM CY45-05_1 #24,423,in time,340,83
+Tongji,timesfm25,NCM CY45-05_1 #25,453,in time,370,83
+Tongji,timesfm25,NCM CY45-05_1 #26,407,in time,340,67
+Tongji,timesfm25,NCM CY45-05_1 #28,414,in time,340,74
+Tongji,timesfm25,NCM CY45-05_1 #8,399,in time,320,79
+Tongji,timesfm25,NCM+NCA CY25-05_1 #1,481,in time,400,81
+Tongji,timesfm25,NCM+NCA CY25-05_1 #2,458,in time,380,78
+Tongji,timesfm25,NCM+NCA CY25-05_2 #2,435,in time,370,65
+Tongji,timesfm25,NCM+NCA CY25-05_2 #3,470,in time,400,70
+Tongji,timesfm25,NCM+NCA CY25-05_4 #1,482,in time,400,82
+Tongji,timesfm25,NCM+NCA CY25-05_4 #3,452,in time,390,62
+Tongji,tirex2,NCA CY25-025_1 #3,213,in time,130,83
+Tongji,tirex2,NCA CY25-025_1 #6,197,in time,160,37
+Tongji,tirex2,NCA CY25-025_1 #7,201,in time,170,31
+Tongji,tirex2,NCA CY25-05_1 #10,174,in time,120,54
+Tongji,tirex2,NCA CY25-05_1 #11,130,in time,110,20
+Tongji,tirex2,NCA CY25-05_1 #12,127,late,110,17
+Tongji,tirex2,NCA CY25-05_1 #14,161,in time,130,31
+Tongji,tirex2,NCA CY25-05_1 #17,149,in time,110,39
+Tongji,tirex2,NCA CY25-05_1 #18,150,in time,110,40
+Tongji,tirex2,NCA CY25-05_1 #2,138,in time,110,28
+Tongji,tirex2,NCA CY25-05_1 #6,155,in time,120,35
+Tongji,tirex2,NCA CY25-05_1 #7,143,in time,110,33
+Tongji,tirex2,NCA CY25-1_1 #2,24,missed,,
+Tongji,tirex2,NCA CY25-1_1 #3,24,missed,,
+Tongji,tirex2,NCA CY25-1_1 #4,26,missed,,
+Tongji,tirex2,NCA CY25-1_1 #5,21,missed,,
+Tongji,tirex2,NCA CY25-1_1 #7,20,missed,,
+Tongji,tirex2,NCA CY35-05_1 #1,404,in time,320,84
+Tongji,tirex2,NCA CY35-05_1 #2,369,in time,310,59
+Tongji,tirex2,NCA CY45-05_1 #1,432,in time,350,82
+Tongji,tirex2,NCA CY45-05_1 #11,296,in time,200,96
+Tongji,tirex2,NCA CY45-05_1 #12,472,in time,400,72
+Tongji,tirex2,NCA CY45-05_1 #13,415,in time,350,65
+Tongji,tirex2,NCA CY45-05_1 #16,219,early,110,109
+Tongji,tirex2,NCA CY45-05_1 #17,183,in time,110,73
+Tongji,tirex2,NCA CY45-05_1 #18,322,in time,240,82
+Tongji,tirex2,NCA CY45-05_1 #23,451,in time,370,81
+Tongji,tirex2,NCA CY45-05_1 #26,355,in time,270,85
+Tongji,tirex2,NCM CY25-05_1 #12,196,in time,150,46
+Tongji,tirex2,NCM CY25-05_1 #13,321,in time,270,51
+Tongji,tirex2,NCM CY25-05_1 #15,228,in time,170,58
+Tongji,tirex2,NCM CY25-05_1 #16,247,in time,180,67
+Tongji,tirex2,NCM CY25-05_1 #5,339,in time,280,59
+Tongji,tirex2,NCM CY25-05_1 #9,308,in time,240,68
+Tongji,tirex2,NCM CY35-05_1 #1,419,in time,320,99
+Tongji,tirex2,NCM CY35-05_1 #3,472,in time,380,92
+Tongji,tirex2,NCM CY45-05_1 #12,435,in time,340,95
+Tongji,tirex2,NCM CY45-05_1 #14,387,in time,300,87
+Tongji,tirex2,NCM CY45-05_1 #18,384,in time,300,84
+Tongji,tirex2,NCM CY45-05_1 #19,407,in time,320,87
+Tongji,tirex2,NCM CY45-05_1 #20,394,in time,310,84
+Tongji,tirex2,NCM CY45-05_1 #21,435,in time,350,85
+Tongji,tirex2,NCM CY45-05_1 #22,409,in time,320,89
+Tongji,tirex2,NCM CY45-05_1 #24,423,in time,340,83
+Tongji,tirex2,NCM CY45-05_1 #25,453,in time,360,93
+Tongji,tirex2,NCM CY45-05_1 #26,407,in time,320,87
+Tongji,tirex2,NCM CY45-05_1 #28,414,in time,320,94
+Tongji,tirex2,NCM CY45-05_1 #8,399,in time,310,89
+Tongji,tirex2,NCM+NCA CY25-05_1 #1,481,in time,390,91
+Tongji,tirex2,NCM+NCA CY25-05_1 #2,458,early,350,108
+Tongji,tirex2,NCM+NCA CY25-05_2 #2,435,in time,340,95
+Tongji,tirex2,NCM+NCA CY25-05_2 #3,470,in time,380,90
+Tongji,tirex2,NCM+NCA CY25-05_4 #1,482,in time,400,82
+Tongji,tirex2,NCM+NCA CY25-05_4 #3,452,in time,360,92
+Tongji,toto2-22m,NCA CY25-025_1 #3,213,in time,130,83
+Tongji,toto2-22m,NCA CY25-025_1 #6,197,in time,160,37
+Tongji,toto2-22m,NCA CY25-025_1 #7,201,in time,170,31
+Tongji,toto2-22m,NCA CY25-05_1 #10,174,in time,120,54
+Tongji,toto2-22m,NCA CY25-05_1 #11,130,in time,110,20
+Tongji,toto2-22m,NCA CY25-05_1 #12,127,late,110,17
+Tongji,toto2-22m,NCA CY25-05_1 #14,161,in time,130,31
+Tongji,toto2-22m,NCA CY25-05_1 #17,149,in time,110,39
+Tongji,toto2-22m,NCA CY25-05_1 #18,150,in time,110,40
+Tongji,toto2-22m,NCA CY25-05_1 #2,138,in time,110,28
+Tongji,toto2-22m,NCA CY25-05_1 #6,155,in time,120,35
+Tongji,toto2-22m,NCA CY25-05_1 #7,143,in time,110,33
+Tongji,toto2-22m,NCA CY25-1_1 #2,24,missed,,
+Tongji,toto2-22m,NCA CY25-1_1 #3,24,missed,,
+Tongji,toto2-22m,NCA CY25-1_1 #4,26,missed,,
+Tongji,toto2-22m,NCA CY25-1_1 #5,21,missed,,
+Tongji,toto2-22m,NCA CY25-1_1 #7,20,missed,,
+Tongji,toto2-22m,NCA CY35-05_1 #1,404,in time,320,84
+Tongji,toto2-22m,NCA CY35-05_1 #2,369,in time,310,59
+Tongji,toto2-22m,NCA CY45-05_1 #1,432,in time,350,82
+Tongji,toto2-22m,NCA CY45-05_1 #11,296,in time,210,86
+Tongji,toto2-22m,NCA CY45-05_1 #12,472,in time,380,92
+Tongji,toto2-22m,NCA CY45-05_1 #13,415,in time,340,75
+Tongji,toto2-22m,NCA CY45-05_1 #16,219,early,110,109
+Tongji,toto2-22m,NCA CY45-05_1 #17,183,in time,140,43
+Tongji,toto2-22m,NCA CY45-05_1 #18,322,in time,230,92
+Tongji,toto2-22m,NCA CY45-05_1 #23,451,in time,380,71
+Tongji,toto2-22m,NCA CY45-05_1 #26,355,in time,280,75
+Tongji,toto2-22m,NCM CY25-05_1 #12,196,in time,150,46
+Tongji,toto2-22m,NCM CY25-05_1 #13,321,in time,260,61
+Tongji,toto2-22m,NCM CY25-05_1 #15,228,in time,170,58
+Tongji,toto2-22m,NCM CY25-05_1 #16,247,in time,180,67
+Tongji,toto2-22m,NCM CY25-05_1 #5,339,in time,280,59
+Tongji,toto2-22m,NCM CY25-05_1 #9,308,in time,240,68
+Tongji,toto2-22m,NCM CY35-05_1 #1,419,in time,330,89
+Tongji,toto2-22m,NCM CY35-05_1 #3,472,in time,380,92
+Tongji,toto2-22m,NCM CY45-05_1 #12,435,in time,350,85
+Tongji,toto2-22m,NCM CY45-05_1 #14,387,in time,300,87
+Tongji,toto2-22m,NCM CY45-05_1 #18,384,in time,300,84
+Tongji,toto2-22m,NCM CY45-05_1 #19,407,in time,330,77
+Tongji,toto2-22m,NCM CY45-05_1 #20,394,in time,310,84
+Tongji,toto2-22m,NCM CY45-05_1 #21,435,in time,350,85
+Tongji,toto2-22m,NCM CY45-05_1 #22,409,in time,330,79
+Tongji,toto2-22m,NCM CY45-05_1 #24,423,in time,340,83
+Tongji,toto2-22m,NCM CY45-05_1 #25,453,in time,370,83
+Tongji,toto2-22m,NCM CY45-05_1 #26,407,in time,320,87
+Tongji,toto2-22m,NCM CY45-05_1 #28,414,in time,330,84
+Tongji,toto2-22m,NCM CY45-05_1 #8,399,in time,320,79
+Tongji,toto2-22m,NCM+NCA CY25-05_1 #1,481,early,380,101
+Tongji,toto2-22m,NCM+NCA CY25-05_1 #2,458,in time,370,88
+Tongji,toto2-22m,NCM+NCA CY25-05_2 #2,435,in time,350,85
+Tongji,toto2-22m,NCM+NCA CY25-05_2 #3,470,in time,390,80
+Tongji,toto2-22m,NCM+NCA CY25-05_4 #1,482,in time,390,92
+Tongji,toto2-22m,NCM+NCA CY25-05_4 #3,452,in time,360,92

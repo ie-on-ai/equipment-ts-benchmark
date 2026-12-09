@@ -1,0 +1,6 @@
+hypothesis,verdict,deciding_number,deciding_text
+H1,supported,0.169,"MATR share_in_time: chronos3-tiny 0.938 (61/65) vs chronos2 0.769 (50/65), delta +0.169 (supported >= 0.00, rejected <= -0.10)"
+H2,cannot_tell,0.169,"MATR share_early: chronos3-base 0.169 (11/65) vs chronos2 0.231 (15/65) (supported <= 0.10, rejected >= 0.20)"
+H3,rejected,0.0,"HUST share delta -0.020, paired median lead delta +0.0; Tongji share delta -0.204, paired median lead delta -15.0"
+H4,supported,0.138,"MATR chronos3-base-min vs chronos3-base: share_in_time delta +0.138, share_early delta -0.062"
+H5,rejected,-0.065,"Pooled 169 cells share_in_time: chronos3-base 0.781 (132/169) vs timestral 0.846 (143/169), delta -0.065 (MATR 0.738 vs 0.723; HUST 0.960 vs 0.980; Tongji 0.667 vs 0.870)"

@@ -1,0 +1,61 @@
+{
+  "chronos3-tiny": {
+    "provider": "Amazon Science",
+    "repo": "amazon/chronos-3-tiny",
+    "revision": "2e83f1493447bff4ff28c9e810298afca3d52273",
+    "params": "25M",
+    "license": "Apache-2.0",
+    "apache_only": true,
+    "max_context": 32768,
+    "covariates": true,
+    "aggregation_head": true,
+    "notes": "Must pass cross_learning=False in walk-forward benchmarks to prevent batch leakage."
+  },
+  "chronos3-small": {
+    "provider": "Amazon Science",
+    "repo": "amazon/chronos-3-small",
+    "revision": "807c03969daac1d7048aa2af2b7dadcee11d4747",
+    "params": "156M",
+    "license": "Apache-2.0",
+    "apache_only": true,
+    "max_context": 32768,
+    "covariates": true,
+    "aggregation_head": true,
+    "notes": "Must pass cross_learning=False in walk-forward benchmarks to prevent batch leakage."
+  },
+  "chronos3-base": {
+    "provider": "Amazon Science",
+    "repo": "amazon/chronos-3-base",
+    "revision": "82143e8cca0640097599f53020829e66423e1f20",
+    "params": "473M",
+    "license": "Apache-2.0",
+    "apache_only": true,
+    "max_context": 32768,
+    "covariates": true,
+    "aggregation_head": true,
+    "notes": "Must pass cross_learning=False in walk-forward benchmarks to prevent batch leakage."
+  },
+  "chronos2": {
+    "provider": "Amazon Science",
+    "repo": "amazon/chronos-2",
+    "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+    "params": "120M",
+    "license": "Apache-2.0",
+    "apache_only": true,
+    "max_context": 8192,
+    "covariates": true,
+    "aggregation_head": false
+  },
+  "timestral": {
+    "provider": "Mistral AI",
+    "repo": "mistralai/Timestral-209M",
+    "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+    "params": "209M",
+    "license": "Modified-MIT (<$20M/mo consolidated revenue)",
+    "apache_only": false,
+    "max_context": 32768,
+    "covariates": true,
+    "aggregation_head": false,
+    "notes": "Excluded under --apache-only. Package code is Apache-2.0; weights restrict companies/employers exceeding USD 20M preceding-month global consolidated revenue."
+  }
+}
